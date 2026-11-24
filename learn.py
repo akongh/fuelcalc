@@ -1,6 +1,6 @@
-print("Рассчёт расхода топлива\n")
+print("РАСЧЁТ РАСХОДА ТОПЛИВА\n")
 
-season = int(input("ЗИМА — 0, ЛЕТО — 1:"))
+season = int(input("Зима / Лето (0 / 1):"))
 
 if season == 0:
     season_maessage = "ЗИМА"
@@ -18,9 +18,11 @@ print("Коэф. для асфальта:", asf)
 print("Коэф. для линейной:", lin)
 print("Коэф. для города:", gor)
 
-km_asf = float(input("КМ по асфальту:"))
-km_lin = float(input("КМ по линейной:"))
-km_gor = float(input("КМ по городу:"))
+print("\n")
+print("Пройдено км:")
+km_asf = float(input("по асфальту —"))
+km_lin = float(input("по линейной —"))
+km_gor = float(input("по городу —"))
 
 rashod = (km_asf * asf + km_lin * lin + km_gor * gor) / 100
 
