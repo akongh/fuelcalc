@@ -1,14 +1,14 @@
 print("Рассчёт расхода топлива\n")
 
-season = input("ЗИМА — 0, ЛЕТО — 1:")
+season = int(input("ЗИМА — 0, ЛЕТО — 1:"))
 
-if season == int("0"):
-    season_maessage = "Сезон — ЗИМА"
+if season == 0:
+    season_maessage = "ЗИМА"
     asf = 8.51
     lin = 9.32
     gor = 9.72
 else:
-    season_maessage = "Сезон — ЛЕТО"
+    season_maessage = "ЛЕТО"
     asf = 7.86
     lin = 8.67
     gor = 9.07
@@ -18,10 +18,10 @@ print("Коэф. для асфальта:", asf)
 print("Коэф. для линейной:", lin)
 print("Коэф. для города:", gor)
 
-km_asf = input("КМ по асфальту:")
-km_lin = input("КМ по линейной:")
-km_gor = input("КМ по городу:")
+km_asf = float(input("КМ по асфальту:"))
+km_lin = float(input("КМ по линейной:"))
+km_gor = float(input("КМ по городу:"))
 
-rashod = int(km_asf) * asf + int(km_lin) * lin + int(km_gor) * gor
+rashod = (km_asf * asf + km_lin * lin + km_gor * gor) / 100
 
-print("Общий расход топлива:", round(rashod / 100, 0))
+print("Общий расход топлива:", round(rashod, 0))
