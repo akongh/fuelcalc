@@ -7,7 +7,9 @@ authors = [
     { name = "Andrei K.", email = "andreikcontact@gmail.com" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "flet>=1.1.4",
+]
 
 [project.scripts]
 learn-python = "learn_python:main"
